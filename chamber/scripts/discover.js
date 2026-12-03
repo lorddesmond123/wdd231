@@ -1,5 +1,5 @@
 
-// CURRENT YEAR
+ // CURRENT YEAR
 
 document.querySelector("#currentyear").textContent =
     new Date().getFullYear();
@@ -18,6 +18,7 @@ const formattedDate =
     String(lastModified.getSeconds()).padStart(2, "0");
 
 document.querySelector("#lastModified").textContent = formattedDate;
+
 
 // RESPONSIVE NAVIGATION
 
@@ -131,7 +132,9 @@ async function loadDiscoverCards() {
 
             const button = document.createElement("a");
             button.classList.add("learn-more");
-            button.textContent = "Learn More";
+
+            // DESCRIPTIVE LINK TEXT
+            button.textContent = "View " + place.name + " on Google Maps";
 
             button.href =
                 "https://www.google.com/maps/search/?api=1&query=" +
