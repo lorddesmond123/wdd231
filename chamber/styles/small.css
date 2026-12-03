@@ -723,13 +723,7 @@ footer p {
     grid-area: h;
 }
 
-/* FOOTER */
-
-footer {
-    background-color: #14213d;
-    color: #ffffff;
-    padding: 25px 15px;
-}
+/* DISCOVER FOOTER LAYOUT */
 
 .footer-content {
     max-width: 950px;

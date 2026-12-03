@@ -5,7 +5,9 @@
    Tablet and Desktop
 ================================= */
 
-/* TABLET AND DESKTOP */
+/* =================================
+   TABLET AND DESKTOP - 700px+
+================================= */
 
 @media screen and (min-width: 700px) {
 
@@ -119,10 +121,46 @@
     #spotlight-container {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    /* DISCOVER PAGE - TABLET */
+
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "a a"
+            "b c"
+            "d e"
+            "f g"
+            "h h";
+    }
+
+    .discover-card img {
+        height: 230px;
+    }
+
+    /* LARGE SCREEN FOOTER CONTENT */
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        max-width: 950px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .footer-left,
+    .footer-right {
+        width: 50%;
+    }
+
+    .footer-right {
+        text-align: left;
+    }
 }
 
 /* =================================
-   LARGE DESKTOP
+   LARGE DESKTOP - 1000px+
 ================================= */
 
 @media screen and (min-width: 1000px) {
@@ -186,41 +224,11 @@
     .spotlight-card {
         padding: 20px;
     }
-}
 
-
-/* =================================
-   DISCOVER PAGE - TABLET
-================================= */
-
-@media screen and (min-width: 700px) {
-
-    .discover-grid {
-        grid-template-columns: repeat(2, 1fr);
-
-        grid-template-areas:
-            "a a"
-            "b c"
-            "d e"
-            "f g"
-            "h h";
-    }
-
-    .discover-card img {
-        height: 230px;
-    }
-
-}
-
-/* =================================
-   DISCOVER PAGE - DESKTOP
-================================= */
-
-@media screen and (min-width: 1000px) {
+    /* DISCOVER PAGE - DESKTOP */
 
     .discover-grid {
         grid-template-columns: repeat(4, 1fr);
-
         grid-template-areas:
             "a a b c"
             "d e b f"
@@ -240,29 +248,4 @@
     .discover-card:hover img {
         transform: scale(1.05);
     }
-
-}
-
-/* LARGE SCREEN FOOTER */
-
-@media screen and (min-width: 700px) {
-
-    .footer-content {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: flex-start;
-        max-width: 950px;
-        margin: 0 auto;
-        gap: 30px;
-    }
-
-    .footer-left,
-    .footer-right {
-        width: 50%;
-    }
-
-    .footer-right {
-        text-align: left;
-    }
-
 }
