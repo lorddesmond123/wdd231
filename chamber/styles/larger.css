@@ -187,3 +187,82 @@
         padding: 20px;
     }
 }
+
+
+/* =================================
+   DISCOVER PAGE - TABLET
+================================= */
+
+@media screen and (min-width: 700px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        grid-template-areas:
+            "a a"
+            "b c"
+            "d e"
+            "f g"
+            "h h";
+    }
+
+    .discover-card img {
+        height: 230px;
+    }
+
+}
+
+/* =================================
+   DISCOVER PAGE - DESKTOP
+================================= */
+
+@media screen and (min-width: 1000px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+
+        grid-template-areas:
+            "a a b c"
+            "d e b f"
+            "g h h f";
+        gap: 25px;
+    }
+
+    .discover-card img {
+        height: 220px;
+        transition: transform 0.4s ease;
+    }
+
+    .discover-card:hover {
+        box-shadow: 0 6px 16px #00000030;
+    }
+
+    .discover-card:hover img {
+        transform: scale(1.05);
+    }
+
+}
+
+/* LARGE SCREEN FOOTER */
+
+@media screen and (min-width: 700px) {
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        max-width: 950px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .footer-left,
+    .footer-right {
+        width: 50%;
+    }
+
+    .footer-right {
+        text-align: left;
+    }
+
+}
