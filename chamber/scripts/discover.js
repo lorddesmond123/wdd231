@@ -1,11 +1,15 @@
 
- // CURRENT YEAR
+// =====================================
+// CURRENT YEAR
+// =====================================
 
 document.querySelector("#currentyear").textContent =
     new Date().getFullYear();
 
 
+// =====================================
 // LAST MODIFIED DATE
+// =====================================
 
 const lastModified = new Date(document.lastModified);
 
@@ -20,7 +24,9 @@ const formattedDate =
 document.querySelector("#lastModified").textContent = formattedDate;
 
 
+// =====================================
 // RESPONSIVE NAVIGATION
+// =====================================
 
 const menuButton = document.querySelector("#menu-button");
 const primaryNav = document.querySelector("#primary-nav");
@@ -43,7 +49,9 @@ menuButton.addEventListener("click", function () {
 });
 
 
+// =====================================
 // LAST VISIT MESSAGE
+// =====================================
 
 const visitMessage = document.querySelector("#visit-message");
 
@@ -84,12 +92,14 @@ if (lastVisit === null || isNaN(Number(lastVisit))) {
 }
 
 
-// SAVE THE CURRENT VISIT
+// SAVE CURRENT VISIT
 
 localStorage.setItem("lastVisit", currentVisit);
 
 
+// =====================================
 // LOAD DISCOVER CARDS FROM JSON
+// =====================================
 
 const discoverGrid = document.querySelector("#discover-grid");
 
@@ -105,55 +115,105 @@ async function loadDiscoverCards() {
 
         const places = await response.json();
 
-        places.forEach(function (place) {
+        const fragment = document.createDocumentFragment();
+
+        places.forEach(function (place, index) {
+
+            // CREATE CARD
 
             const card = document.createElement("section");
 
             card.classList.add("discover-card");
 
+            // CREATE IMAGE
+
             const image = document.createElement("img");
+
             image.src = place.image;
             image.alt = place.name;
-            image.loading = "lazy";
+
+            // First image loads immediately.
+            // Other images load when needed.
+
+            if (index === 0) {
+
+                image.loading = "eager";
+                image.fetchPriority = "high";
+
+            } else {
+
+                image.loading = "lazy";
+
+            }
+
+            image.decoding = "async";
+
+            // CARD CONTENT
 
             const content = document.createElement("div");
+
             content.classList.add("card-content");
 
+            // HEADING
+
             const heading = document.createElement("h2");
+
             heading.textContent = place.name;
 
+            // ADDRESS
+
             const address = document.createElement("p");
+
             address.classList.add("address");
+
             address.textContent = place.address;
 
+            // DESCRIPTION
+
             const description = document.createElement("p");
+
             description.classList.add("description");
+
             description.textContent = place.description;
 
+            // GOOGLE MAPS LINK
+
             const button = document.createElement("a");
+
             button.classList.add("learn-more");
 
-            // DESCRIPTIVE LINK TEXT
-            button.textContent = "View " + place.name + " on Google Maps";
+            button.textContent =
+                "View " + place.name + " on Google Maps";
 
             button.href =
                 "https://www.google.com/maps/search/?api=1&query=" +
                 encodeURIComponent(place.name + ", " + place.address);
 
             button.target = "_blank";
+
             button.rel = "noopener noreferrer";
 
+            // ASSEMBLE CARD
+
             content.appendChild(heading);
+
             content.appendChild(address);
+
             content.appendChild(description);
+
             content.appendChild(button);
 
             card.appendChild(image);
+
             card.appendChild(content);
 
-            discoverGrid.appendChild(card);
+            fragment.appendChild(card);
 
         });
+
+        // ADD ALL CARDS TO THE PAGE AT ONCE
+
+        discoverGrid.appendChild(fragment);
 
     } catch (error) {
 

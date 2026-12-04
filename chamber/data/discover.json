@@ -4,48 +4,48 @@
         "name": "Jos City",
         "address": "Jos, Plateau State, Nigeria",
         "description": "Jos is the capital of Plateau State. It is known for its beautiful highland environment, rich culture, and pleasant climate.",
-        "image": "images/jos-city.webp.jpg"
+        "image": "images/jos-city.webp"
     },
     {
         "name": "Assop Falls",
         "address": "Jos-Abuja Road, Plateau State, Nigeria",
         "description": "Assop Falls is a beautiful natural waterfall surrounded by rocks and green vegetation. It is a popular scenic attraction.",
-        "image": "images/assop-falls.webp.jpg"
+        "image": "images/assop-falls.webp"
     },
     {
         "name": "Jos Wildlife Park",
         "address": "Jos, Plateau State, Nigeria",
         "description": "Jos Wildlife Park offers visitors an opportunity to enjoy nature, wildlife, and outdoor recreational activities.",
-        "image": "images/jos-wildlife-park.webp.jpg"
+        "image": "images/jos-wildlife-park.webp"
     },
     {
         "name": "National Museum Jos",
         "address": "Jos, Plateau State, Nigeria",
         "description": "The National Museum Jos preserves Nigerian history, archaeology, traditional arts, and cultural heritage.",
-        "image": "images/national-museum.webp.jpg"
+        "image": "images/national-museum.webp"
     },
     {
         "name": "Shere Hills",
         "address": "Shere Hills, Jos, Plateau State, Nigeria",
         "description": "Shere Hills is known for its impressive rocky landscape and beautiful views of the surrounding highlands.",
-        "image": "images/shere-hills.webp.jpg"
+        "image": "images/shere-hills.webp"
     },
     {
         "name": "Kurra Falls",
         "address": "Barkin Ladi, Plateau State, Nigeria",
         "description": "Kurra Falls is a scenic natural attraction in Plateau State, known for its waterfalls and surrounding rocky landscape.",
-        "image": "images/kurra-falls.webp.jpg"
+        "image": "images/kurra-falls.webp"
     },
     {
         "name": "Terminus Market",
         "address": "Terminus, Jos, Plateau State, Nigeria",
         "description": "Terminus Market is an important commercial area where visitors can experience local trading and everyday community life.",
-        "image": "images/terminus-market.webp.jpg"
+        "image": "images/terminus-market.webp"
     },
     {
         "name": "Riyom Rock Formation",
         "address": "Riyom, Plateau State, Nigeria",
         "description": "Riyom Rock Formation is a famous natural landmark featuring large balanced rocks and an impressive landscape.",
-        "image": "images/riyom-rocks.webp.jpg"
+        "image": "images/riyom-rocks.webp"
     }
 ]
