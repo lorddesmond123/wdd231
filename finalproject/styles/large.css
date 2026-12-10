@@ -1,0 +1,176 @@
+
+/* =================================
+   STUDENT LEARNING HUB
+   LARGE SCREEN CSS
+================================= */
+
+@media screen and (min-width: 768px) {
+
+    /* HEADER */
+
+    .header-container {
+        flex-wrap: nowrap;
+    }
+
+    .logo {
+        font-size: 1.15rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        width: auto;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding: 0;
+    }
+
+    .navigation a {
+        padding: 10px 16px;
+    }
+
+    /* HERO */
+
+    .hero {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 70px 7%;
+        gap: 45px;
+    }
+
+    .hero-image img {
+        height: 380px;
+    }
+
+    /* FEATURE CARDS */
+
+    .feature-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* SUBJECT CARDS */
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* FEATURED CONTENT */
+
+    .featured-content {
+        grid-template-columns: 2fr 1fr;
+        padding: 45px;
+    }
+
+    /* REGISTRATION */
+
+    .registration-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1.2fr;
+        gap: 40px;
+    }
+
+}
+
+@media screen and (min-width: 1100px) {
+
+    .hero {
+        padding-left: max(7%, calc((100% - 1150px) / 2));
+        padding-right: max(7%, calc((100% - 1150px) / 2));
+    }
+
+    .hero-image img {
+        height: 420px;
+    }
+
+    .feature-card {
+        padding: 35px 28px;
+    }
+
+}
+
+
+@media screen and (min-width: 768px) {
+
+    .course-controls {
+        grid-template-columns: 2fr 1fr 1fr;
+        align-items: end;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (min-width: 1100px) {
+
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+@media screen and (min-width: 768px) {
+
+    .quiz-panel {
+        padding: 40px;
+    }
+
+    .quiz-selection {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: end;
+    }
+
+    .quiz-selection label {
+        grid-column: 1 / -1;
+    }
+
+    .quiz-selection button {
+        min-height: 45px;
+    }
+
+}
+
+@media screen and (min-width: 768px) {
+
+    .registration-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 40px;
+    }
+
+    .registration-form {
+        margin-top: 0;
+    }
+
+    .confirmation-card {
+        padding: 45px;
+    }
+
+    .submission-item {
+        grid-template-columns: 180px 1fr;
+        align-items: start;
+    }
+
+    .confirmation-actions {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+}

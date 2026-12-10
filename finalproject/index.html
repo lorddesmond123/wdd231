@@ -1,0 +1,452 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Student Learning Hub provides Mathematics and Computer Studies resources, interactive quizzes, and learning materials to help students succeed.">
+
+    <meta name="author" content="Henga Liambee Desmond">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Student Learning Hub">
+    <meta property="og:description" content="Learn Mathematics and Computer Studies with helpful resources and interactive quizzes.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/learning-hub.jpg">
+    <meta property="og:url" content="https://YOUR-GITHUB-USERNAME.github.io/wdd231/finalproject/">
+
+    <title>Student Learning Hub | Home</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/main.js" type="module"></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon" aria-hidden="true">SL</span>
+                <span>Student Learning Hub</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="index.html" class="active" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="courses.html">Courses</a>
+                    </li>
+                    <li>
+                        <a href="quizzes.html">Quizzes</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-label">WELCOME TO STUDENT LEARNING HUB</p>
+
+                <h1>Learn Today, Succeed Tomorrow</h1>
+
+                <p>
+                    Explore educational resources, improve your Mathematics
+                    and Computer Studies skills, and test your knowledge
+                    through interactive quizzes.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="courses.html" class="btn btn-primary">
+                        Explore Courses
+                    </a>
+
+                    <a href="quizzes.html" class="btn btn-secondary">
+                        Take a Quiz
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/learning-hub.jpg"
+                    alt="Students studying together with computers and books"
+                    width="600"
+                    height="450">
+            </div>
+
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro section-container">
+
+            <div class="section-heading">
+
+                <p class="section-label">ABOUT OUR PLATFORM</p>
+
+                <h2>Welcome to Your Learning Journey</h2>
+
+                <p>
+                    Student Learning Hub is designed to make learning
+                    simple, engaging, and accessible to everyone.
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <span class="feature-icon" aria-hidden="true">📘</span>
+
+                    <h3>Quality Resources</h3>
+
+                    <p>
+                        Access helpful learning materials and explanations
+                        in Mathematics and Computer Studies.
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <span class="feature-icon" aria-hidden="true">💻</span>
+
+                    <h3>Computer Skills</h3>
+
+                    <p>
+                        Develop your understanding of computers,
+                        programming, and digital technology.
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <span class="feature-icon" aria-hidden="true">📝</span>
+
+                    <h3>Interactive Quizzes</h3>
+
+                    <p>
+                        Practise your knowledge through interactive
+                        questions and receive instant feedback.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Learning Subjects -->
+        <section class="subjects-section">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">WHAT YOU CAN LEARN</p>
+
+                    <h2>Explore Our Learning Subjects</h2>
+
+                    <p>
+                        Discover subjects that will help you build
+                        knowledge and develop useful skills.
+                    </p>
+
+                </div>
+
+                <div class="subject-grid">
+
+                    <article class="subject-card mathematics">
+
+                        <span aria-hidden="true">🔢</span>
+
+                        <h3>Mathematics</h3>
+
+                        <p>
+                            Improve your problem-solving skills through
+                            numbers, algebra, geometry, and more.
+                        </p>
+
+                        <a href="courses.html?subject=Mathematics">
+                            Explore Mathematics →
+                        </a>
+
+                    </article>
+
+                    <article class="subject-card computer">
+
+                        <span aria-hidden="true">🖥️</span>
+
+                        <h3>Computer Studies</h3>
+
+                        <p>
+                            Learn computer fundamentals, programming,
+                            software, and digital technologies.
+                        </p>
+
+                        <a href="courses.html?subject=Computer%20Studies">
+                            Explore Computer Studies →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Learning -->
+        <section class="featured-section section-container">
+
+            <div class="section-heading">
+
+                <p class="section-label">START LEARNING</p>
+
+                <h2>Build Your Knowledge</h2>
+
+                <p>
+                    Find useful learning materials and practise
+                    at your own pace.
+                </p>
+
+            </div>
+
+            <div class="featured-content">
+
+                <div>
+
+                    <h3>Ready to test your knowledge?</h3>
+
+                    <p>
+                        Challenge yourself with our interactive quizzes
+                        and discover how much you have learned.
+                    </p>
+
+                    <a href="quizzes.html" class="btn btn-primary">
+                        Start Practising
+                    </a>
+
+                </div>
+
+                <div class="featured-icon" aria-hidden="true">
+                    🎓
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Registration Section -->
+        <section class="registration-section section-container" id="register">
+
+            <div class="registration-content">
+
+                <p class="section-label">JOIN OUR LEARNING COMMUNITY</p>
+
+                <h2>Start Your Learning Journey</h2>
+
+                <p>
+                    Register your interest and choose a subject
+                    you would like to learn.
+                </p>
+
+            </div>
+
+            <form
+                class="registration-form"
+                action="form-action.html"
+                method="get">
+
+                <div class="form-field">
+
+                    <label for="firstName">First Name</label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        name="firstName"
+                        autocomplete="given-name"
+                        required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="lastName">Last Name</label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        name="lastName"
+                        autocomplete="family-name"
+                        required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="subject">Preferred Subject</label>
+
+                    <select id="subject" name="subject" required>
+
+                        <option value="">Choose a subject</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Computer Studies">Computer Studies</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="learningLevel">Learning Level</label>
+
+                    <select id="learningLevel" name="learningLevel" required>
+
+                        <option value="">Choose your level</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="message">Additional Message (Optional)</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us what you would like to learn..."></textarea>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit Registration
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h2>Student Learning Hub</h2>
+
+                <p>
+                    Making learning simple, accessible, and engaging
+                    for every student.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="quizzes.html">Quizzes</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-project">
+
+                <h3>Project Information</h3>
+
+                <p>WDD231 Individual Website Project</p>
+
+                <a href="https://byui-cse.github.io/wdd231-ww-course/">
+                    Course Information
+                </a>
+
+                <p>
+                    <a href="#" id="video-link">
+                        JavaScript Demonstration Video
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Student Learning Hub. All rights reserved.
+            </p>
+
+            <p>
+                Designed for learning and academic development.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```

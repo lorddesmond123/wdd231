@@ -1,0 +1,147 @@
+
+[
+    {
+        "id": 1,
+        "title": "Basic Mathematics",
+        "subject": "Mathematics",
+        "level": "Beginner",
+        "description": "Learn basic mathematical operations, including addition, subtraction, multiplication and division.",
+        "duration": "4 weeks"
+    },
+    {
+        "id": 2,
+        "title": "Algebra",
+        "subject": "Mathematics",
+        "level": "Intermediate",
+        "description": "Understand algebraic expressions, equations, variables and mathematical relationships.",
+        "duration": "5 weeks"
+    },
+    {
+        "id": 3,
+        "title": "Geometry",
+        "subject": "Mathematics",
+        "level": "Intermediate",
+        "description": "Explore shapes, angles, lines, areas, volumes and geometric properties.",
+        "duration": "4 weeks"
+    },
+    {
+        "id": 4,
+        "title": "Trigonometry",
+        "subject": "Mathematics",
+        "level": "Advanced",
+        "description": "Study sine, cosine, tangent and their applications in solving mathematical problems.",
+        "duration": "6 weeks"
+    },
+    {
+        "id": 5,
+        "title": "Statistics",
+        "subject": "Mathematics",
+        "level": "Intermediate",
+        "description": "Learn data collection, presentation, mean, median, mode and probability.",
+        "duration": "5 weeks"
+    },
+    {
+        "id": 6,
+        "title": "Fractions and Decimals",
+        "subject": "Mathematics",
+        "level": "Beginner",
+        "description": "Understand fractions, decimal numbers, percentages and their everyday applications.",
+        "duration": "3 weeks"
+    },
+    {
+        "id": 7,
+        "title": "Number Systems",
+        "subject": "Mathematics",
+        "level": "Beginner",
+        "description": "Learn natural numbers, integers, rational numbers and number conversions.",
+        "duration": "3 weeks"
+    },
+    {
+        "id": 8,
+        "title": "Introduction to Computers",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Discover computer fundamentals, characteristics, uses and applications.",
+        "duration": "3 weeks"
+    },
+    {
+        "id": 9,
+        "title": "Computer Hardware",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Understand computer components, input devices, output devices and storage devices.",
+        "duration": "4 weeks"
+    },
+    {
+        "id": 10,
+        "title": "Computer Software",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Explore system software, application software and computer operating systems.",
+        "duration": "3 weeks"
+    },
+    {
+        "id": 11,
+        "title": "Introduction to Programming",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Understand programming concepts, algorithms, flowcharts and problem-solving.",
+        "duration": "5 weeks"
+    },
+    {
+        "id": 12,
+        "title": "HTML Fundamentals",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Learn how to structure web pages using HTML elements and semantic markup.",
+        "duration": "3 weeks"
+    },
+    {
+        "id": 13,
+        "title": "CSS Fundamentals",
+        "subject": "Computer Studies",
+        "level": "Beginner",
+        "description": "Learn how to style websites using CSS selectors, colours, layouts and responsive design.",
+        "duration": "4 weeks"
+    },
+    {
+        "id": 14,
+        "title": "JavaScript Basics",
+        "subject": "Computer Studies",
+        "level": "Intermediate",
+        "description": "Learn variables, functions, arrays, objects and interactive web development.",
+        "duration": "6 weeks"
+    },
+    {
+        "id": 15,
+        "title": "Database Management",
+        "subject": "Computer Studies",
+        "level": "Intermediate",
+        "description": "Understand databases, tables, records, queries and database management systems.",
+        "duration": "5 weeks"
+    },
+    {
+        "id": 16,
+        "title": "Computer Networking",
+        "subject": "Computer Studies",
+        "level": "Intermediate",
+        "description": "Learn network types, communication devices, internet services and networking concepts.",
+        "duration": "5 weeks"
+    },
+    {
+        "id": 17,
+        "title": "Cybersecurity Fundamentals",
+        "subject": "Computer Studies",
+        "level": "Intermediate",
+        "description": "Discover online safety, passwords, digital privacy and basic cybersecurity practices.",
+        "duration": "4 weeks"
+    },
+    {
+        "id": 18,
+        "title": "Python Programming",
+        "subject": "Computer Studies",
+        "level": "Intermediate",
+        "description": "Learn Python syntax, variables, conditions, loops and functions.",
+        "duration": "6 weeks"
+    }
+]
