@@ -469,3 +469,109 @@ textarea:focus-visible {
         transition-duration: 0.01ms;
     }
 }
+/* =================================
+   STUDY TIPS SECTION
+================================= */
+
+.study-tips {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.tip-card {
+    background-color: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.tip-card h3 {
+    color: var(--secondary-color);
+}
+
+.tip-card p {
+    color: var(--light-text);
+}
+
+.tip-card button {
+    margin-top: auto;
+    padding: 10px 16px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tip-card button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* =================================
+   REGISTRATION FORM
+================================= */
+
+.registration-section {
+    padding: 55px 5%;
+}
+
+.registration-form {
+    width: 100%;
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.registration-form label {
+    display: block;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 6px;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+.registration-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.registration-form button[type="submit"] {
+    padding: 12px 22px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-form button[type="submit"]:hover {
+    background-color: var(--secondary-color);
+}
